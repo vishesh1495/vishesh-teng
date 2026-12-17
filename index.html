@@ -4,7 +4,18 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Vishesh Teng | Strategy, Product &amp; Venture Building</title>
-<meta name="description" content="Vishesh Teng: ESCP MBA (2026) with 8+ years of experience, 3+ as a payments product manager. Market entry, benchmarking, business model evaluation, and founder of LastGround BR. Open to strategy roles.">
+<meta name="description" content="Vishesh Teng: ESCP MBA (2026) with 8+ years of experience, 3+ as a payments product manager. Market entry, benchmarking, business model evaluation, and co-founder of LastGround BR. Open to strategy roles.">
+<link rel="canonical" href="https://vishesh1495.github.io/vishesh-teng/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://vishesh1495.github.io/vishesh-teng/">
+<meta property="og:title" content="Vishesh Teng | Strategy, Product &amp; Venture Building">
+<meta property="og:description" content="ESCP MBA. Market entry, business models and unit economics, grounded in 8+ years of building products. Co-founder of LastGround BR.">
+<meta property="og:image" content="https://vishesh1495.github.io/vishesh-teng/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Vishesh Teng, strategy and product">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%232a3fd0'/%3E%3Ctext x='32' y='42' font-family='Arial,Helvetica,sans-serif' font-size='28' font-weight='700' text-anchor='middle' fill='%23fff'%3EVT%3C/text%3E%3C/svg%3E">
 <style>
 /* Layout concept: a hybrid journey. A clean light opening (portrait under a giant wide name),
    a cobalt sweep into a dark chapter where a particle cloud morphs through the SDLC story,
@@ -199,7 +210,7 @@ button { font: inherit; color: inherit; }
 
 /* Story steps with morphing particle cloud */
 .steps { position: relative; }
-.js .steps { height: 540svh; }
+.js .steps { height: 360svh; }
 .steps-pin { position: relative; }
 .js .steps-pin { position: sticky; top: 0; height: 100svh; overflow: hidden; }
 .cloud { display: none; }
@@ -260,6 +271,15 @@ button { font: inherit; color: inherit; }
   .city.is-open i::after { animation: beat 1.6s ease-out infinite; }
   @keyframes beat { 0% { transform: scale(0.6); opacity: 0.9; } 40% { transform: scale(1.9); opacity: 0; } 100% { opacity: 0; } }
 }
+.tline { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--nline); }
+.tline li { border-bottom: 1px solid var(--nline); }
+.tl-row { width: 100%; display: grid; grid-template-columns: 6.5rem minmax(0, 1fr); gap: 16px; align-items: baseline; padding: 16px 4px; background: none; border: 0; color: var(--frost); text-align: left; cursor: pointer; }
+.tl-yr { color: var(--glow); white-space: nowrap; }
+.tl-body { display: grid; gap: 4px; }
+.tl-body b { font-weight: 600; font-size: 1.0625rem; line-height: 1.3; transition: color 200ms ease; }
+.tl-body span { color: var(--frost-2); font-size: 0.9375rem; line-height: 1.45; }
+.tl-row:hover .tl-body b { color: var(--glow); }
+@media (max-width: 680px) { .tl-row { grid-template-columns: minmax(0, 1fr); gap: 6px; } }
 .stops { display: grid; gap: 16px; }
 .js .stops { display: none; }
 .stop { background: rgba(13, 15, 24, 0.86); border: 1px solid var(--nline); border-radius: 10px; padding: clamp(24px, 3vw, 36px); display: grid; gap: 4px; }
@@ -370,6 +390,13 @@ details.more .bullets { margin-top: 10px; }
   .js .bars.in .bar { transform: none; transition: transform 1200ms var(--ease); }
   .js .bars.in .bar.after { transition-delay: 220ms; }
 }
+.path-wrap { display: grid; gap: 20px; }
+.path { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; counter-reset: pth; }
+.path li { counter-increment: pth; display: grid; gap: 6px; align-content: start; padding: 12px 14px; border: 1px solid var(--nline); border-radius: var(--r); font-size: 0.9375rem; line-height: 1.3; }
+.path li::before { content: counter(pth, decimal-leading-zero); font-family: var(--mono); font-size: 0.6875rem; letter-spacing: 0.08em; color: var(--glow); }
+.path li.rec { background: var(--glow); border-color: var(--glow); color: var(--night); font-weight: 600; }
+.path li.rec::before { color: var(--night); }
+@media (max-width: 680px) { .path { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 .legend { display: flex; flex-wrap: wrap; gap: 6px 18px; font-family: var(--mono); font-size: 0.75rem; color: var(--frost-2); text-transform: uppercase; letter-spacing: 0.06em; }
 .legend i { display: inline-block; width: 10px; height: 10px; border-radius: 2px; margin-right: 8px; vertical-align: -1px; }
 
@@ -714,13 +741,6 @@ dialog.story::backdrop { background: rgba(6, 7, 13, 0.72); -webkit-backdrop-filt
 
 <a class="skip" href="#main">Skip to content</a>
 
-<div class="loader" id="loader" aria-hidden="true">
-  <div class="loader-bar" id="loader-bar"></div>
-  <p class="loader-name mono">Vishesh Teng</p>
-  <p class="loader-role mono">Strategy, product<br>and venture building</p>
-  <p class="loader-count"><span id="loader-num">0</span><small>%</small></p>
-</div>
-
 <header class="masthead" id="top" data-tone="light">
   <div class="wrap top-inner">
     <a class="brand" href="#hero" aria-label="Vishesh Teng, back to top">VISHESH TENG</a>
@@ -732,6 +752,7 @@ dialog.story::backdrop { background: rgba(6, 7, 13, 0.72); -webkit-backdrop-filt
         <li><a class="link" href="#skills">Skills</a></li>
         <li><a class="link" href="#education">Education</a></li>
         <li><a class="link" href="#contact">Connect</a></li>
+        <li><a class="link" href="Vishesh_Teng_CV.pdf" download>CV &darr;</a></li>
       </ul>
       <a class="btn btn-ink" href="#contact">Get in Touch</a>
       <button class="menu-btn" id="menu-btn" type="button" aria-expanded="false" aria-controls="sheet-menu" aria-label="Open menu"><span></span><span></span></button>
@@ -747,6 +768,7 @@ dialog.story::backdrop { background: rgba(6, 7, 13, 0.72); -webkit-backdrop-filt
     <li><a class="big" href="#skills"><span>04</span>Skills</a></li>
     <li><a class="big" href="#education"><span>05</span>Education</a></li>
     <li><a class="big" href="#contact"><span>06</span>Get in Touch</a></li>
+    <li><a class="big" href="Vishesh_Teng_CV.pdf" download><span>07</span>Download CV</a></li>
   </ul>
   <p class="foot">Paris, France. Right to work in France, open to relocation.</p>
 </div>
@@ -761,26 +783,26 @@ dialog.story::backdrop { background: rgba(6, 7, 13, 0.72); -webkit-backdrop-filt
       <div class="hero-lede">
         <p><b>Strategy and product leader.</b> ESCP MBA with 8+ years in tech, 3+ owning payments products. I size markets, test business models and turn them into decisions.</p>
         <div class="hero-ctas">
-          <a class="btn btn-ink" href="#venture">Founder Case</a>
+          <a class="btn btn-ink" href="#venture">Venture Case</a>
           <a class="btn btn-line" href="#impact">See Impact <span class="arrow" aria-hidden="true">&rarr;</span></a>
         </div>
       </div>
       <div class="hero-foot">
-        <span class="pill">Product <i>&rarr;</i> Strategy <i>&rarr;</i> Founder</span>
-        <p class="where"><b>Paris, France.</b><br>Right to work in France. Open to relocation.</p>
+        <span class="pill">Product <i>&rarr;</i> Strategy <i>&rarr;</i> Co-founder</span>
+        <p class="where"><b>Open to strategy and transformation roles.</b><br>Paris, with the right to work in France. Open to relocation.</p>
       </div>
     </div>
     <div class="hero-below wrap">
       <div class="hero-lede">
         <p><b>Strategy and product leader.</b> ESCP MBA with 8+ years in tech, 3+ owning payments products. I size markets, test business models and turn them into decisions.</p>
         <div class="hero-ctas">
-          <a class="btn btn-ink" href="#venture">Founder Case</a>
+          <a class="btn btn-ink" href="#venture">Venture Case</a>
           <a class="btn btn-line" href="#impact">See Impact <span class="arrow" aria-hidden="true">&rarr;</span></a>
         </div>
       </div>
       <div class="hero-foot">
-        <span class="pill">Product <i>&rarr;</i> Strategy <i>&rarr;</i> Founder</span>
-        <p class="where"><b>Paris, France.</b><br>Right to work in France. Open to relocation.</p>
+        <span class="pill">Product <i>&rarr;</i> Strategy <i>&rarr;</i> Co-founder</span>
+        <p class="where"><b>Open to strategy and transformation roles.</b><br>Paris, with the right to work in France. Open to relocation.</p>
       </div>
     </div>
   </section>
@@ -864,51 +886,56 @@ dialog.story::backdrop { background: rgba(6, 7, 13, 0.72); -webkit-backdrop-filt
       <div class="wrap">
         <div class="head">
           <h2 class="title" id="impact-title">Impact</h2>
-          <p class="sub">Strategy and product work, each with a story. Open a card to see the problem, what I did and the outcome.</p>
+          <p class="sub">Strategy first, then the product results behind it. Open a card to see the problem, what I did and the outcome.</p>
         </div>
         <div class="bento">
-          <button class="tile feature" type="button" data-story="s-paylink" aria-haspopup="dialog">
+          <button class="tile feature" type="button" data-story="s-schneider" aria-haspopup="dialog">
             <span class="open-story" aria-hidden="true"><svg class="ico"><use href="#ic-plus"/></svg></span>
             <div>
-              <div class="big"><span data-count="42" data-suffix="%">42%</span></div>
-              <p class="what" style="margin-top:18px">Link-to-payment conversion, up from 30%</p>
-              <p class="ctx">Pay by Link revamp using funnel analysis and controlled experiments, Network International.</p>
+              <div class="big">UK</div>
+              <p class="what" style="margin-top:18px">Market-entry strategy for Schneider Electric's energy flexibility platform</p>
+              <p class="ctx">ESCP MBA capstone. I led the team, and we presented the recommendation to Schneider leadership.</p>
             </div>
-            <div class="bars" role="img" aria-label="Before and after the Pay by Link revamp: link-to-payment conversion 30% to 42%; seven-day merchant activation 25% to 40%; 90-day merchant retention 60% to 72%.">
-              <div class="bar-row"><div class="bar-head"><span>Link-to-payment conversion</span><span>30% to 42%</span></div><div class="bar-pair"><span class="bar before" style="width:71.43%"></span><span class="bar after" style="width:100%"></span></div></div>
-              <div class="bar-row"><div class="bar-head"><span>Seven-day merchant activation</span><span>25% to 40%</span></div><div class="bar-pair"><span class="bar before" style="width:62.5%"></span><span class="bar after" style="width:100%"></span></div></div>
-              <div class="bar-row"><div class="bar-head"><span>90-day merchant retention</span><span>60% to 72%</span></div><div class="bar-pair"><span class="bar before" style="width:83.33%"></span><span class="bar after" style="width:100%"></span></div></div>
+            <div class="path-wrap">
+              <ol class="path" aria-label="How the recommendation was built">
+                <li>Market sizing</li>
+                <li>Competitor benchmarking</li>
+                <li>Value-chain analysis</li>
+                <li>Customer and vendor interviews</li>
+                <li>Three business models evaluated</li>
+                <li class="rec">Recommended: a neutral marketplace</li>
+              </ol>
               <span class="read">Read the story</span>
             </div>
           </button>
-          <button class="tile accent" type="button" data-story="s-schneider" aria-haspopup="dialog">
-            <span class="open-story" aria-hidden="true"><svg class="ico"><use href="#ic-plus"/></svg></span>
-            <div class="big"><span data-count="3">3</span></div>
-            <div><p class="what">Business models tested, one recommended</p><p class="ctx">UK market-entry strategy for Schneider Electric's energy flexibility platform.</p></div>
-            <span class="read">Read the story</span>
-          </button>
-          <button class="tile" type="button" data-story="s-saudi" aria-haspopup="dialog">
+          <button class="tile accent" type="button" data-story="s-saudi" aria-haspopup="dialog">
             <span class="open-story" aria-hidden="true"><svg class="ico"><use href="#ic-plus"/></svg></span>
             <div class="big">KSA</div>
-            <div><p class="what">Market entry into Saudi Arabia</p><p class="ctx">Regulatory approvals, local banking partners and go-live readiness for the payment platform.</p></div>
-            <span class="read">Read the story</span>
-          </button>
-          <button class="tile frost" type="button" data-story="s-agents" aria-haspopup="dialog">
-            <span class="open-story" aria-hidden="true"><svg class="ico"><use href="#ic-plus"/></svg></span>
-            <div class="big"><span data-count="85" data-suffix="%">85%</span></div>
-            <div><p class="what">Fewer tickets for human agents</p><p class="ctx">Two LLM agents for merchant onboarding and payout status.</p></div>
+            <div><p class="what">Market entry into Saudi Arabia</p><p class="ctx">Took the payment platform live, through regulatory approvals and local banking partners.</p></div>
             <span class="read">Read the story</span>
           </button>
           <button class="tile" type="button" data-story="s-leroy" aria-haspopup="dialog">
             <span class="open-story" aria-hidden="true"><svg class="ico"><use href="#ic-plus"/></svg></span>
             <div class="big"><span data-count="5">5</span></div>
-            <div><p class="what">Level maturity model for digital channels</p><p class="ctx">Like-for-like benchmark and transformation roadmap, Leroy Merlin Spain.</p></div>
+            <div><p class="what">Level maturity model behind a transformation roadmap</p><p class="ctx">Leroy Merlin Spain: separated real capability gaps from features that merely existed.</p></div>
+            <span class="read">Read the story</span>
+          </button>
+          <button class="tile frost" type="button" data-story="s-paylink" aria-haspopup="dialog">
+            <span class="open-story" aria-hidden="true"><svg class="ico"><use href="#ic-plus"/></svg></span>
+            <div class="big"><span data-count="42" data-suffix="%">42%</span></div>
+            <div><p class="what">Link-to-payment conversion, up from 30%</p><p class="ctx">Pay by Link revamp: seven-day activation 25% to 40%, 90-day retention 60% to 72%.</p></div>
+            <span class="read">Read the story</span>
+          </button>
+          <button class="tile" type="button" data-story="s-agents" aria-haspopup="dialog">
+            <span class="open-story" aria-hidden="true"><svg class="ico"><use href="#ic-plus"/></svg></span>
+            <div class="big"><span data-count="85" data-suffix="%">85%</span></div>
+            <div><p class="what">Fewer tickets for human agents</p><p class="ctx">Two LLM agents: answers went from 3 hours to instant, onboarding from 3 days to 5 hours.</p></div>
             <span class="read">Read the story</span>
           </button>
           <button class="tile" type="button" data-story="s-cases" aria-haspopup="dialog">
             <span class="open-story" aria-hidden="true"><svg class="ico"><use href="#ic-plus"/></svg></span>
-            <div class="big"><span data-count="200">200</span></div>
-            <div><p class="what">Support cases analysed to rank problems</p><p class="ctx">Discovery and business cases before investment was committed.</p></div>
+            <div class="big">3 cases</div>
+            <div><p class="what">Base, downside and upside in every business case</p><p class="ctx">Investment followed evidence, and custom features that cost more than they returned were retired.</p></div>
             <span class="read">Read the story</span>
           </button>
         </div>
@@ -1083,7 +1110,7 @@ dialog.story::backdrop { background: rgba(6, 7, 13, 0.72); -webkit-backdrop-filt
         <div class="atlas">
           <div class="head atlas-head">
             <h2 class="title" id="journey-title">Journey</h2>
-            <p class="sub">8+ years across four cities, from engineering to product to strategy. Spin the globe and select a pulse, or pick a city.</p>
+            <p class="sub">8+ years, from engineering to product to strategy. Every role is listed below: select one for the full story, or spin the globe.</p>
           </div>
           <div class="globe-wrap" id="globe-wrap">
             <canvas class="globe" id="globe" aria-hidden="true"></canvas>
@@ -1100,8 +1127,15 @@ dialog.story::backdrop { background: rgba(6, 7, 13, 0.72); -webkit-backdrop-filt
             <div class="stop stop-intro">
               <p class="mono">Four cities, one thread</p>
               <p>Two companies, two MBA consulting projects and a venture of my own, from engineering to strategy.</p>
-              <p class="small">Select a city to see what I did there.</p>
-            </div>
+              </div>
+
+            <ol class="tline" aria-label="Experience timeline">
+              <li><button class="tl-row" type="button" data-open="paris"><span class="tl-yr mono">2026</span><span class="tl-body"><b>Co-founder and Tech Lead, LastGround BR</b><span>Trinity Games, Paris. Outdoor AR battle royale: market sizing, unit economics and the launch plan.</span></span></button></li>
+              <li><button class="tl-row" type="button" data-open="madrid"><span class="tl-yr mono">2026</span><span class="tl-body"><b>Benchmarking Workstream Lead, Leroy Merlin Spain</b><span>ESCP MBA project, Madrid. A five-level maturity model and a transformation roadmap.</span></span></button></li>
+              <li><button class="tl-row" type="button" data-open="paris"><span class="tl-yr mono">2025 - 26</span><span class="tl-body"><b>Capstone Team Lead, Schneider Electric Digital</b><span>ESCP MBA capstone, Paris. UK market-entry strategy; recommended a neutral marketplace.</span></span></button></li>
+              <li><button class="tl-row" type="button" data-open="dubai"><span class="tl-yr mono">2022 - 25</span><span class="tl-body"><b>Product Manager, Network International</b><span>Payments for 240,000+ merchants, Dubai. Led the Saudi Arabia market entry; lifted conversion from 30% to 42%.</span></span></button></li>
+              <li><button class="tl-row" type="button" data-open="jaipur"><span class="tl-yr mono">2017 - 21</span><span class="tl-body"><b>QA Lead Engineer and Release Manager, DeCurtis</b><span>Cruise guest technology, Jaipur. Proposed and helped build a CI/CD pipeline.</span></span></button></li>
+            </ol>
 
             <div class="stops" id="stops">
 
@@ -1235,46 +1269,46 @@ dialog.story::backdrop { background: rgba(6, 7, 13, 0.72); -webkit-backdrop-filt
           <div class="group" style="--c:0">
             <p class="mono">Diagnose</p>
             <ul>
-              <li style="--i:0">Market sizing<span class="n">01</span></li>
-              <li style="--i:1">Competitor benchmarking<span class="n">02</span></li>
-              <li style="--i:2">Value-chain analysis<span class="n">03</span></li>
-              <li style="--i:3">Maturity models<span class="n">04</span></li>
+              <li style="--i:0">Market sizing</li>
+              <li style="--i:1">Competitor benchmarking</li>
+              <li style="--i:2">Value-chain analysis</li>
+              <li style="--i:3">Maturity models</li>
             </ul>
           </div>
           <div class="group" style="--c:1">
             <p class="mono">Decide</p>
             <ul>
-              <li style="--i:0">Business model evaluation<span class="n">05</span></li>
-              <li style="--i:1">Market-entry strategy<span class="n">06</span></li>
-              <li style="--i:2">Business cases and pricing<span class="n">07</span></li>
-              <li style="--i:3">Unit economics<span class="n">08</span></li>
+              <li style="--i:0">Business model evaluation</li>
+              <li style="--i:1">Market-entry strategy</li>
+              <li style="--i:2">Business cases and pricing</li>
+              <li style="--i:3">Unit economics</li>
             </ul>
           </div>
           <div class="group" style="--c:2">
             <p class="mono">Discover</p>
             <ul>
-              <li style="--i:0">Customer and vendor interviews<span class="n">09</span></li>
-              <li style="--i:1">Stakeholder workshops<span class="n">10</span></li>
-              <li style="--i:2">Funnel and cohort analysis<span class="n">11</span></li>
-              <li style="--i:3">Controlled experiments<span class="n">12</span></li>
+              <li style="--i:0">Customer and vendor interviews</li>
+              <li style="--i:1">Stakeholder workshops</li>
+              <li style="--i:2">Funnel and cohort analysis</li>
+              <li style="--i:3">Controlled experiments</li>
             </ul>
           </div>
           <div class="group" style="--c:3">
             <p class="mono">Deliver</p>
             <ul>
-              <li style="--i:0">Product ownership<span class="n">13</span></li>
-              <li style="--i:1">Backlog and prioritisation<span class="n">14</span></li>
-              <li style="--i:2">Go-live readiness<span class="n">15</span></li>
-              <li style="--i:3">Stakeholder management<span class="n">16</span></li>
+              <li style="--i:0">Product ownership</li>
+              <li style="--i:1">Backlog and prioritisation</li>
+              <li style="--i:2">Go-live readiness</li>
+              <li style="--i:3">Stakeholder management</li>
             </ul>
           </div>
           <div class="group" style="--c:4">
             <p class="mono">AI</p>
             <ul>
-              <li style="--i:0">LLM agents<span class="n">17</span></li>
-              <li style="--i:1">RAG and evaluation<span class="n">18</span></li>
-              <li style="--i:2">Hands-on prototyping<span class="n">19</span></li>
-              <li style="--i:3">Agentic AI certification<span class="n">20</span></li>
+              <li style="--i:0">LLM agents</li>
+              <li style="--i:1">RAG and evaluation</li>
+              <li style="--i:2">Hands-on prototyping</li>
+              <li style="--i:3">Agentic AI certification</li>
             </ul>
           </div>
         </div>
@@ -1283,21 +1317,21 @@ dialog.story::backdrop { background: rgba(6, 7, 13, 0.72); -webkit-backdrop-filt
           <div class="col" style="--c:0">
             <div class="col-head"><b>Communication</b></div>
             <ul>
-              <li style="--i:0">Executive presentations<span class="n">01</span></li>
-              <li style="--i:1">Written reports and slide decks<span class="n">02</span></li>
-              <li style="--i:2">Business model canvas<span class="n">03</span></li>
-              <li style="--i:3">Workshop facilitation<span class="n">04</span></li>
-              <li style="--i:4">Cross-functional leadership<span class="n">05</span></li>
+              <li style="--i:0">Executive presentations</li>
+              <li style="--i:1">Written reports and slide decks</li>
+              <li style="--i:2">Business model canvas</li>
+              <li style="--i:3">Workshop facilitation</li>
+              <li style="--i:4">Cross-functional leadership</li>
             </ul>
           </div>
           <div class="col" style="--c:1">
             <div class="col-head"><b>Technical</b></div>
             <ul>
-              <li style="--i:0">SQL<span class="n">01</span></li>
-              <li style="--i:1">REST APIs<span class="n">02</span></li>
-              <li style="--i:2">Google Cloud Platform<span class="n">03</span></li>
-              <li style="--i:3">Reads Java and Python<span class="n">04</span></li>
-              <li style="--i:4">CI/CD and test automation<span class="n">05</span></li>
+              <li style="--i:0">SQL</li>
+              <li style="--i:1">REST APIs</li>
+              <li style="--i:2">Google Cloud Platform</li>
+              <li style="--i:3">Reads Java and Python</li>
+              <li style="--i:4">CI/CD and test automation</li>
             </ul>
           </div>
         </div>
@@ -1389,7 +1423,7 @@ dialog.story::backdrop { background: rgba(6, 7, 13, 0.72); -webkit-backdrop-filt
       <h2 class="mono" id="closing-title">The differentiator</h2>
       <svg class="qmark" viewBox="0 0 64 48" aria-hidden="true"><path d="M0 48V29.6C0 12.9 8.3 3 24.4 0l2.9 6.3C18.6 9 14.3 14.4 13.8 22H26v26H0Zm36.7 0V29.6C36.7 12.9 45 3 61.1 0L64 6.3C55.3 9 51 14.4 50.5 22h12.2v26H36.7Z"/></svg>
       <blockquote class="quote">
-        <p>I've seen too many strategies die in slide decks. My work is grounded in implementation reality. I know what takes <em>2 weeks</em> versus <em>2 years</em>, and why that matters to the P&amp;L.</p>
+        <p>A strategy is only as good as its execution. I know what takes <em>2 weeks</em> versus <em>2 years</em>, and why that matters to the P&amp;L.</p>
       </blockquote>
       <div class="signoff" id="signoff">
         <div class="sig" role="img" aria-label="Signed, Vishesh Teng">
@@ -1418,6 +1452,7 @@ dialog.story::backdrop { background: rgba(6, 7, 13, 0.72); -webkit-backdrop-filt
       <p class="contact-sub">Open to Strategy, Business Transformation and Product Strategy roles. Based in Paris with the right to work in France, open to relocation.</p>
       <div class="reach">
         <a class="primary" href="mailto:vishesh.teng@gmail.com"><span class="ic"><svg class="ico" aria-hidden="true"><use href="#ic-mail"/></svg></span>Email me</a>
+        <a href="Vishesh_Teng_CV.pdf" download><span class="ic"><svg class="ico" aria-hidden="true" style="transform:rotate(135deg)"><use href="#ic-arrow-up-right"/></svg></span>Download CV</a>
         <a href="https://www.linkedin.com/in/vishesh-teng" target="_blank" rel="noopener"><span class="ic"><svg class="ico" aria-hidden="true"><use href="#ic-brand-linkedin"/></svg></span>LinkedIn</a>
         <a href="tel:+33753856073"><span class="ic"><svg class="ico" aria-hidden="true"><use href="#ic-phone"/></svg></span>Call</a>
       </div>
@@ -1491,26 +1526,16 @@ dialog.story::backdrop { background: rgba(6, 7, 13, 0.72); -webkit-backdrop-filt
   window.addEventListener('resize', fit);
   if (document.fonts && document.fonts.ready) document.fonts.ready.then(fit);
 
-  /* ---- Preloader ---- */
-  var loader = document.getElementById('loader'), num = document.getElementById('loader-num'), bar = document.getElementById('loader-bar');
-  var start = performance.now(), shown = 0, done = false;
-  function finish() { done = true; }
-  function tick(now) {
-    var target = done ? (now - start < 900 ? 90 : 100) : Math.min(88, 20 + (now - start) / 25);
-    shown += (target - shown) * 0.12;
-    if (target === 100 && 100 - shown < 0.6) shown = 100;
-    num.textContent = Math.round(shown);
-    bar.style.transform = 'scaleX(' + (shown / 100) + ')';
-    if (shown >= 100) { root.classList.add('loaded'); setTimeout(function () { loader.hidden = true; }, 1000); return; }
-    requestAnimationFrame(tick);
-  }
-  if (reduce) { root.classList.add('loaded'); loader.hidden = true; }
-  else {
-    requestAnimationFrame(tick);
-    var ready = function () { (document.fonts && document.fonts.ready ? document.fonts.ready : Promise.resolve()).then(finish); };
-    if (document.readyState === 'complete') ready(); else window.addEventListener('load', ready);
-    setTimeout(finish, 2400);
-  }
+  /* ---- Start the hero intro on the first frame (no preloader) ---- */
+  requestAnimationFrame(function () { root.classList.add('loaded'); });
+
+  /* ---- Experience timeline rows open the matching city card ---- */
+  document.querySelectorAll('.tl-row[data-open]').forEach(function (row) {
+    row.addEventListener('click', function () {
+      var city = document.querySelector('.city[data-stop="' + row.getAttribute('data-open') + '"]');
+      if (city) city.click();
+    });
+  });
 
   /* ---- Reveal once ---- */
   function once(selector, cls, opts, cb) {
