@@ -598,11 +598,29 @@ dialog.story::backdrop { background: rgba(6, 7, 13, 0.72); -webkit-backdrop-filt
 .vc-traction .kpis b { color: var(--glow); }
 .vc-where div.us { background: var(--cobalt); border-color: var(--cobalt); }
 .vc-where div.us span { color: rgba(255, 255, 255, 0.86); }
+.vc-ue { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: 28px clamp(28px, 4vw, 56px); align-items: start; }
+.vc-ue-side { display: grid; gap: 16px; }
+.ue { list-style: none; margin: 6px 0 0; padding: 0; display: grid; gap: 16px; }
+.ue li { display: grid; gap: 7px; }
+.ue .uh { display: flex; justify-content: space-between; gap: 12px; font-size: 0.9375rem; }
+.ue .uh b { font-family: var(--mono); font-weight: 400; font-size: 0.875rem; white-space: nowrap; }
+.ue .uh small { display: block; color: var(--frost-2); font-size: 0.8125rem; }
+.ue .ut { position: relative; height: 12px; border-radius: 3px; background: rgba(233, 234, 242, 0.06); display: flex; overflow: hidden; }
+.ue .us { height: 100%; width: var(--w); background: var(--glow); transform-origin: left; }
+.ue .us.iap { background: #b9c1ff; }
+.ue .us.be { background: var(--frost); }
+.ue .us.cac { background: transparent; border: 1.5px dashed var(--frost); border-radius: 3px; }
+.ue .key { display: flex; flex-wrap: wrap; gap: 4px 16px; font-family: var(--mono); font-size: 0.6875rem; letter-spacing: 0.06em; text-transform: uppercase; color: var(--frost-2); }
+.ue .key i { display: inline-block; width: 9px; height: 9px; border-radius: 2px; margin-right: 7px; vertical-align: -1px; }
+@media (prefers-reduced-motion: no-preference) {
+  .js .ue .us { transform: scaleX(0); }
+  .js .ue.in .us { transform: none; transition: transform 1000ms var(--ease); }
+}
 .vc-foot { margin-top: 22px; color: var(--frost-2); font-size: 0.8125rem; line-height: 1.55; max-width: 110ch; }
 .vc-foot a { color: var(--frost); }
 @media (max-width: 900px) {
   .vc-head, .vc-grid, .vc-grid.three { grid-template-columns: minmax(0, 1fr); }
-  .vc-where { grid-template-columns: minmax(0, 1fr); }
+  .vc-where, .vc-ue { grid-template-columns: minmax(0, 1fr); }
 }
 @media (max-width: 680px) {
   .kpis { grid-template-columns: repeat(2, minmax(0, 1fr)); }
@@ -1017,7 +1035,7 @@ dialog.story::backdrop { background: rgba(6, 7, 13, 0.72); -webkit-backdrop-filt
           </article>
         </div>
 
-        <div class="vc-grid three" style="margin-top:14px">
+        <div class="vc-grid" style="margin-top:14px">
           <article class="vc-panel" aria-labelledby="vc-market">
             <div class="vc-panel-head"><h3 id="vc-market">Market sizing</h3></div>
             <div class="vc-big">273M<small>shooter players in Asia-Pacific, a ~$2.1B-a-year market</small></div>
@@ -1025,22 +1043,37 @@ dialog.story::backdrop { background: rgba(6, 7, 13, 0.72); -webkit-backdrop-filt
             <p class="takeaway"><b>Why India first:</b> battle royale is already mainstream there, 93% of phones run Android, 5G keeps lag low, and a 2025 law backs social games over money games.</p>
           </article>
 
-          <article class="vc-panel" aria-labelledby="vc-unit">
-            <div class="vc-panel-head"><h3 id="vc-unit">Unit economics</h3></div>
-            <div class="vc-big">2<small>income sources in a free game: advertisers and players</small></div>
-            <p>Modelled revenue per player from rewarded ads, match tickets, skins and a seasonal battle pass, and set it against the cost to build, run and launch the game.</p>
-            <p class="takeaway"><b>The conclusion:</b> growth has to be organic first. Paid ads scale only once beta players show they come back on day 1 and day 7.</p>
-          </article>
-
           <article class="vc-panel" aria-labelledby="vc-growth">
             <div class="vc-panel-head"><h3 id="vc-growth">Growth strategy</h3></div>
             <div class="vc-big">2027<small>planned launch: India first, then Asia-Pacific</small></div>
-            <p>Build a waitlist through short-form video, recruit creators and college communities, soft launch on Google Play in India, then run a full launch with seasons and community events.</p>
+            <p>College ambassadors and nano creators seed the community, then geo-targeted ads on YouTube Shorts and Meta drive most installs: a city-level soft launch to test ads, then a full launch with a Season 1 battle pass.</p>
             <p class="takeaway"><b>Where we play:</b> the only game that combines battle royale, outdoor play and every phone, with geofenced safe zones in every match.</p>
+          </article>
+
+          <article class="vc-panel wide" aria-labelledby="vc-unit">
+            <div class="vc-panel-head"><h3 id="vc-unit">Unit economics</h3><span class="mono">Base case, per player, first year</span></div>
+            <div class="kpis">
+              <div><b>$0.115</b><span>net revenue per player, after GST and store fees</span></div>
+              <div><b>$0.048</b><span>blended cost to acquire a player</span></div>
+              <div><b>2.4&times;</b><span>revenue for every marketing dollar</span></div>
+              <div><b>~5 mo</b><span>to pay back the marketing spend</span></div>
+            </div>
+            <div class="vc-ue">
+              <ul class="ue" aria-label="Revenue per player against break-even and acquisition cost">
+                <li><div class="uh"><span>Revenue per player<small>rewarded ads + in-app purchases</small></span><b>$0.115</b></div><div class="ut"><span class="us" style="--w:60.9%"></span><span class="us iap" style="--w:39.1%"></span></div></li>
+                <li><div class="uh"><span>Break-even revenue per player<small>covers every cost, launch included</small></span><b>$0.077</b></div><div class="ut"><span class="us be" style="--w:67.3%"></span></div></li>
+                <li><div class="uh"><span>Cost to acquire a player<small>blended across all channels</small></span><b>$0.048</b></div><div class="ut"><span class="us cac" style="--w:41.8%"></span></div></li>
+                <li class="key" aria-hidden="true"><span><i style="background:var(--glow)"></i>Rewarded ads $0.070</span><span><i style="background:#b9c1ff"></i>In-app purchases $0.045</span></li>
+              </ul>
+              <div class="vc-ue-side">
+                <p>Built bottom-up: a retention curve fitted to industry benchmarks (35% of players back on day 1, 15% on day 7, 5% on day 30) gives about 12 active days per player in year one. Ads unlock extra matches beyond the free daily quota, and store revenue is counted after India's 18% GST and the 15% store fee.</p>
+                <p class="takeaway"><b>The insight:</b> on a 90-day view, revenue only supports about $0.04 per install, below India's ~$0.05 benchmark cost. Paid ads pay back only over a full year, so the soft launch has to confirm install cost and day-7 retention before ad spend scales.</p>
+              </div>
+            </div>
           </article>
         </div>
 
-        <p class="vc-foot">Market figures come from public sources: Sensor Tower, State of Mobile Gaming 2025; Statista and Google/VGM 2023; EY-FICCI 2025; StatCounter, June 2026. Traction comes from our own dashboards, December 2026. Forecasts, the unit-economics model and the launch budget are confidential, and I'm happy to walk through them in conversation.</p>
+        <p class="vc-foot">Market figures come from public sources: Sensor Tower, State of Mobile Gaming 2025; Statista and Google/VGM 2023; EY-FICCI 2025; StatCounter, June 2026. Traction comes from our own dashboards, December 2026. Unit economics are base-case outputs of our financial model, built on industry benchmarks for retention, ad rates and install costs, and will be replaced with soft-launch data. The detailed inputs, forecasts and launch budget are confidential, and I&rsquo;m happy to walk through them in conversation.</p>
       </div>
     </section>
 
@@ -1125,7 +1158,7 @@ dialog.story::backdrop { background: rgba(6, 7, 13, 0.72); -webkit-backdrop-filt
                 <p class="tl-ctx">Outdoor AR battle royale, India first. <a href="https://lastgroundbr.com/" target="_blank" rel="noopener">lastgroundbr.com</a></p>
                 <ul class="bullets">
                   <li style="--i:0">Co-founded the venture with two fellow ESCP MBAs and built the playable Unity MVP in 1.5 months, with AR camera aiming and multiplayer lobbies.</li>
-                  <li style="--i:1">Sized the market at 273M shooter players in Asia-Pacific, chose India's 92M as the launch market, and modelled the unit economics behind an organic-first growth plan.</li>
+                  <li style="--i:1">Sized the market at 273M shooter players in Asia-Pacific, chose India's 92M as the launch market, and modelled the unit economics: $0.115 revenue against a $0.048 cost per player, a 2.4&times; return on marketing in the base case.</li>
                   <li style="--i:2">Tested demand before launch: 1,200+ waitlist sign-ups in 25 hours and 7K organic views in two weeks, with zero ad spend. <a href="#venture">See the case</a>.</li>
                 </ul>
                 <div class="stop-head" style="margin-top:34px">
@@ -1490,6 +1523,7 @@ dialog.story::backdrop { background: rgba(6, 7, 13, 0.72); -webkit-backdrop-filt
   }
   once('.assemble', 'in', { threshold: 0.2 });
   once('.impact .bars', 'in', { threshold: 0.3 });
+  once('.ue', 'in', { threshold: 0.3 });
   once('#signoff', 'in', { threshold: 0.5 });
   once('#sweep', 'on', { threshold: 0.35 });
   once('.cols', 'in', { threshold: 0.2 });
