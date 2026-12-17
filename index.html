@@ -590,7 +590,7 @@ dialog.story::backdrop { background: rgba(6, 7, 13, 0.72); -webkit-backdrop-filt
 .kpis b { font-stretch: 125%; font-weight: 700; font-size: clamp(1.3rem, 2vw, 1.8rem); letter-spacing: -0.03em; line-height: 1.05; white-space: nowrap; }
 .kpis span { font-size: 0.8125rem; line-height: 1.35; color: var(--frost-2); }
 .wf { list-style: none; margin: 0; padding: 0; display: grid; gap: 9px; }
-.wf li { display: grid; grid-template-columns: minmax(0, 11rem) minmax(0, 1fr) 4.2rem; gap: 14px; align-items: center; font-size: 0.875rem; }
+.wf li { display: grid; grid-template-columns: minmax(0, 11rem) minmax(0, 1fr) 5.2rem; gap: 14px; align-items: center; font-size: 0.875rem; }
 .wf .wl { line-height: 1.3; }
 .wf .wl small { display: block; color: var(--frost-2); font-size: 0.75rem; }
 .wf .track { position: relative; height: 12px; border-radius: 3px; background: rgba(233, 234, 242, 0.06); }
@@ -619,6 +619,13 @@ dialog.story::backdrop { background: rgba(6, 7, 13, 0.72); -webkit-backdrop-filt
 .vc-where div { display: grid; gap: 6px; padding: 16px 18px; border-radius: var(--r); background: rgba(233, 234, 242, 0.04); border: 1px solid var(--nline); }
 .vc-where b { font-weight: 600; font-size: 1rem; }
 .vc-where span { color: var(--frost-2); font-size: 0.875rem; line-height: 1.45; }
+.vc-ctas { display: flex; flex-wrap: wrap; gap: 10px 12px; }
+.vc-ctas .btn-line { color: var(--frost); }
+.vc-ctas .btn-line:hover { background: var(--frost); color: var(--night); border-color: var(--frost); }
+.vc-traction { grid-column: 1 / -1; }
+.vc-traction .kpis b { color: var(--glow); }
+.vc-where div.us { background: var(--cobalt); border-color: var(--cobalt); }
+.vc-where div.us span { color: rgba(255, 255, 255, 0.86); }
 .vc-foot { margin-top: 22px; color: var(--frost-2); font-size: 0.8125rem; line-height: 1.55; max-width: 110ch; }
 .vc-foot a { color: var(--frost); }
 @media (max-width: 1180px) {
@@ -633,7 +640,7 @@ dialog.story::backdrop { background: rgba(6, 7, 13, 0.72); -webkit-backdrop-filt
   .kpis { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .kpis div:nth-child(n + 3) { margin-top: 14px; }
   .funnel li { width: 100% !important; }
-  .wf li { grid-template-columns: minmax(0, 1fr) 3.6rem; gap: 6px 10px; }
+  .wf li { grid-template-columns: minmax(0, 1fr) 5rem; gap: 6px 10px; }
   .wf .track { grid-column: 1 / -1; grid-row: 2; }
 }
 
@@ -858,7 +865,7 @@ dialog.story::backdrop { background: rgba(6, 7, 13, 0.72); -webkit-backdrop-filt
               <p class="mono">04 / Found</p>
               <h3 class="step-line">And I'm building my own.</h3>
               <p class="step-year">2026</p>
-              <p class="step-copy">Founder of LastGround BR, a mobile free-to-play battle royale. Before building for scale, I sized the market, modelled the unit economics and set a growth strategy with clear go and no-go gates.<span>Pre-launch. Every number is a model with stated assumptions.</span></p>
+              <p class="step-copy">Co-founder and Tech Lead of LastGround BR, an outdoor AR battle royale played in real parks with real friends. I built the Unity MVP in 1.5 months, sized the market and planned the launch in India.<span>1,244 players joined the waitlist in 25 hours, with zero ad spend.</span></p>
             </div>
           </div>
         </article>
@@ -1021,73 +1028,89 @@ dialog.story::backdrop { background: rgba(6, 7, 13, 0.72); -webkit-backdrop-filt
       <div class="wrap">
         <div class="vc-head">
           <div>
-            <p class="eyebrow mono"><span>Founder</span><i>2026</i><i>Pre-launch</i></p>
+            <p class="eyebrow mono"><span>Co-founder and Tech Lead</span><i>2026</i><i>Pre-launch</i></p>
             <h2 class="title" id="venture-title">LastGround BR</h2>
           </div>
           <div class="vc-intro">
-            <p><b>A mobile, free-to-play battle royale I founded.</b> Before building for scale, I treated it like a client engagement: size the market, model the unit economics, then set a growth plan with go and no-go gates.</p>
-            <a class="btn btn-frost" href="https://lastgroundbr.com/" target="_blank" rel="noopener">Visit lastgroundbr.com <svg class="ico" aria-hidden="true"><use href="#ic-arrow-up-right"/></svg></a>
+            <p><b>Real World Royale: an outdoor AR battle royale you play in real parks and campuses, with real friends, using only your phone.</b> I co-founded it with two fellow ESCP MBAs, built the playable Unity MVP in 1.5 months, and ran the business side like a client engagement: size the market, test demand, model the economics, then plan the launch.</p>
+            <div class="vc-ctas">
+              <a class="btn btn-frost" href="https://lastgroundbr.com/" target="_blank" rel="noopener">Visit lastgroundbr.com <svg class="ico" aria-hidden="true"><use href="#ic-arrow-up-right"/></svg></a>
+              <a class="btn btn-line" href="https://youtu.be/D8MdcFVIVUM" target="_blank" rel="noopener">Watch gameplay <svg class="ico" aria-hidden="true"><use href="#ic-arrow-up-right"/></svg></a>
+            </div>
           </div>
         </div>
 
         <div class="vc-grid">
+          <article class="vc-panel vc-traction" aria-labelledby="vc-demand">
+            <div class="vc-panel-head"><h3 id="vc-demand">Demand signals</h3><span class="mono">Before launch, zero ad spend</span></div>
+            <div class="kpis">
+              <div><b>1,244</b><span>waitlist sign-ups in the first 25 hours</span></div>
+              <div><b>7K</b><span>organic views in 2 weeks (YouTube Shorts and Instagram)</span></div>
+              <div><b>~30</b><span>playtest matches, ~6 minutes on average, on 8 Android phones</span></div>
+              <div><b>1.5 mo</b><span>to a playable Unity MVP, with 299 automated tests</span></div>
+            </div>
+          </article>
+
           <article class="vc-panel" aria-labelledby="vc-market">
-            <div class="vc-panel-head"><h3 id="vc-market">Market sizing</h3><span class="mono">Top-down, checked bottom-up</span></div>
+            <div class="vc-panel-head"><h3 id="vc-market">Market sizing</h3><span class="mono">Asia-Pacific, India first</span></div>
             <ol class="funnel" aria-label="Market sizing funnel">
-              <li style="--w:100%;--a:0.10"><span class="lvl">Context</span><span class="val">$197B</span><span class="lab">Global games market, 2025</span></li>
-              <li style="--w:90%;--a:0.16"><span class="lvl">TAM</span><span class="val">$82B</span><span class="lab">Mobile game in-app spend, 2025</span></li>
-              <li style="--w:78%;--a:0.24"><span class="lvl">SAM</span><span class="val">~$5B</span><span class="lab">Mobile battle royale spend</span></li>
-              <li class="som" style="--w:64%"><span class="lvl">SOM, year 3</span><span class="val">~$4.4M</span><span class="lab">About 0.1% of SAM</span></li>
+              <li style="--w:100%;--a:0.08"><span class="lvl">Context</span><span class="val">$4.3B</span><span class="lab">Spent on mobile shooters every year</span></li>
+              <li style="--w:91%;--a:0.14"><span class="lvl">TAM &middot; Asia-Pacific</span><span class="val">~$2.1B</span><span class="lab">273M shooter players</span></li>
+              <li style="--w:82%;--a:0.20"><span class="lvl">SAM &middot; India</span><span class="val">~$200M</span><span class="lab">92.4M shooter players</span></li>
+              <li style="--w:72%;--a:0.27"><span class="lvl">Core players</span><span class="val">22.9M</span><span class="lab">India's core shooter players</span></li>
+              <li class="som" style="--w:62%"><span class="lvl">SOM &middot; Year 1</span><span class="val">~$75K</span><span class="lab">650K players</span></li>
             </ol>
             <ul class="vc-points">
-              <li><b>SAM:</b> genre estimates range from $11B to $15B across platforms; I assume about 40% is mobile.</li>
-              <li><b>Bottom-up check:</b> 120K average daily players &times; $0.10 revenue per daily player &times; 365 days = $4.4M a year, in line with 0.1% of SAM.</li>
-              <li><b>So what:</b> battle royale's share of playtime fell from 19% in 2021 to 12% in 2023-24, and incumbents hold the spend. The plan is a wedge into under-served players, not a head-on fight.</li>
+              <li><b>Why India first:</b> 57% of Indian mobile gamers recently played a battle royale, battle royale and FPS games are growing about 15% a year to 2031, and shooters are the top-earning genre.</li>
+              <li><b>Why now:</b> AR runs on 1.4B+ Android phones, India's 5G keeps lag under 30 ms, and the 2025 Online Gaming Act bans money games while backing social games.</li>
+              <li><b>Then:</b> expand from India across Asia-Pacific's 273M shooter players.</li>
             </ul>
             <p class="vc-note">Bars show the order of the funnel and are not to scale.</p>
           </article>
 
           <article class="vc-panel" aria-labelledby="vc-unit">
-            <div class="vc-panel-head"><h3 id="vc-unit">Unit economics</h3><span class="mono">Per install, lifetime</span></div>
+            <div class="vc-panel-head"><h3 id="vc-unit">Unit economics</h3><span class="mono">Free to play, two income sources</span></div>
             <div class="kpis">
-              <div><b>$0.95</b><span>net lifetime value</span></div>
-              <div><b>$0.72</b><span>blended acquisition cost</span></div>
-              <div><b>1.3&times;</b><span>LTV to CAC</span></div>
-              <div><b>2.5%</b><span>players who pay</span></div>
+              <div><b>~$0.12</b><span>revenue per player in year 1 ($75K / 650K)</span></div>
+              <div><b>$0</b><span>ad spend behind the first 1,244 sign-ups</span></div>
+              <div><b>~$0.03</b><span>marketing budget per year-1 player</span></div>
+              <div><b>$900</b><span>multiplayer, database and cloud costs to launch</span></div>
             </div>
-            <ul class="wf" aria-label="Lifetime value per install, step by step">
-              <li style="--i:0"><span class="wl">In-app purchases<small>2.5% payers &times; $40</small></span><span class="track"><span class="seg" style="--l:0%;--w:76.9%"></span></span><span class="wv">$1.00</span></li>
-              <li style="--i:1"><span class="wl">Rewarded ads</span><span class="track"><span class="seg" style="--l:76.9%;--w:23.1%"></span></span><span class="wv">+$0.30</span></li>
-              <li class="tot" style="--i:2"><span class="wl">Gross LTV</span><span class="track"><span class="seg" style="--l:0%;--w:100%"></span></span><span class="wv">$1.30</span></li>
-              <li class="neg" style="--i:3"><span class="wl">App-store fees<small>30% of purchases</small></span><span class="track"><span class="seg" style="--l:76.9%;--w:23.1%"></span></span><span class="wv">&minus;$0.30</span></li>
-              <li class="neg" style="--i:4"><span class="wl">Servers and anti-cheat</span><span class="track"><span class="seg" style="--l:73.1%;--w:3.8%"></span></span><span class="wv">&minus;$0.05</span></li>
-              <li class="tot" style="--i:5"><span class="wl">Net LTV</span><span class="track"><span class="seg" style="--l:0%;--w:73.1%"></span></span><span class="wv">$0.95</span></li>
-              <li class="cac" style="--i:6"><span class="wl">Blended CAC<small>$1.20 per paid install, 60% paid</small></span><span class="track"><span class="seg" style="--l:0%;--w:55.4%"></span></span><span class="wv">$0.72</span></li>
+            <ul class="vc-points">
+              <li><b>Advertisers pay:</b> a player out of free matches watches one rewarded ad for one more match, or waits for the refill timer, which brings them back daily.</li>
+              <li><b>Players pay:</b> match tickets to play on right away, skins and items in the store, and a seasonal battle pass.</li>
+            </ul>
+            <ul class="wf" aria-label="$50K launch budget by use">
+              <li style="--i:0"><span class="wl">Game development<small>Unity/AR developer, 3D art, QA</small></span><span class="track"><span class="seg" style="--l:0%;--w:47.6%"></span></span><span class="wv">$23,800</span></li>
+              <li style="--i:1"><span class="wl">Marketing<small>Launch and player growth</small></span><span class="track"><span class="seg" style="--l:47.6%;--w:33.9%"></span></span><span class="wv">$16,943</span></li>
+              <li style="--i:2"><span class="wl">Tech, tools and devices</span><span class="track"><span class="seg" style="--l:81.5%;--w:9.5%"></span></span><span class="wv">$4,757</span></li>
+              <li style="--i:3"><span class="wl">Legal, contingency and taxes</span><span class="track"><span class="seg" style="--l:91%;--w:9%"></span></span><span class="wv">$4,500</span></li>
+              <li class="tot" style="--i:4"><span class="wl">Launch budget</span><span class="track"><span class="seg" style="--l:0%;--w:100%"></span></span><span class="wv">$50,000</span></li>
             </ul>
             <ul class="vc-points">
-              <li><b>Sensitivity:</b> if seven-day retention lands at 10% instead of 15%, net LTV falls by about a third, to roughly $0.63, and LTV to CAC drops below 1. Paid growth then stops until retention recovers.</li>
+              <li><b>So what:</b> at about $0.12 per player, paid acquisition cannot carry growth. Growth has to be organic first, and paid ads scale only once beta day-1 and day-7 return rates show that players come back.</li>
             </ul>
-            <div class="gates" aria-label="Go gates"><span>D1 &ge; 40%</span><span>D7 &ge; 15%</span><span>D30 &ge; 6%</span><span>Payback &le; 180 days</span></div>
+            <div class="gates" aria-label="Technical targets by launch"><span>30+ fps on a &#8377;10,000 phone</span><span>&lt;75 ms shot to hit</span><span>99% crash-free</span><span>&lt;15% battery per match</span></div>
           </article>
 
           <article class="vc-panel wide" aria-labelledby="vc-growth">
-            <div class="vc-panel-head"><h3 id="vc-growth">Growth strategy</h3><span class="mono">Retention before scale</span></div>
+            <div class="vc-panel-head"><h3 id="vc-growth">Growth strategy</h3><span class="mono">Roadmap, Nov 2026 - Mar 2028</span></div>
             <ol class="phases">
-              <li class="phase"><span class="mono">Phase 1 / Months 0-6</span><h4>Prove retention</h4><p>Soft launch in two or three low-cost markets. Small paid tests only, to read retention rather than buy volume.</p><span class="gate">Gate: D1 40%, D7 15%</span></li>
-              <li class="phase"><span class="mono">Phase 2 / Months 6-12</span><h4>Prove monetisation</h4><p>Battle pass and cosmetics only, with no pay-to-win, plus opt-in rewarded ads. Tune pricing on real payer data.</p><span class="gate">Gate: 2.5% payers, LTV to CAC 1.3&times;</span></li>
-              <li class="phase"><span class="mono">Phase 3 / In parallel</span><h4>Build organic loops</h4><p>Squad invites, a creator programme, shareable clips and community tournaments. Organic installs keep blended CAC down.</p><span class="gate">Target: 40% organic installs</span></li>
-              <li class="phase"><span class="mono">Phase 4 / Months 12-36</span><h4>Scale with discipline</h4><p>Raise paid acquisition only while payback holds, add markets one at a time, and run a seasonal live-ops calendar.</p><span class="gate">Rule: payback under 180 days</span></li>
+              <li class="phase"><span class="mono">Phase 1 / Nov 2026 - Mar 2027</span><h4>Build and create buzz</h4><p>Finish the MVP by February 2027. Grow the waitlist through YouTube Shorts and Instagram, then run a closed beta with the waitlist players.</p><span class="gate">Gate: a playable beta, MVP by Feb 2027</span></li>
+              <li class="phase"><span class="mono">Phase 2 / Apr - Jun 2027</span><h4>Soft launch in India</h4><p>Go live on Google Play, run a creators and colleges programme, then test targeted ads. Soft launch in India in June 2027.</p><span class="gate">Gate: day-1 and day-7 return rates</span></li>
+              <li class="phase"><span class="mono">Phase 3 / Jul - Sep 2027</span><h4>Expand</h4><p>Ship player updates from live feedback, widen across India and start launch ads once the technical targets hold.</p><span class="gate">Gate: 30+ fps, &lt;75 ms, 99% crash-free</span></li>
+              <li class="phase"><span class="mono">Phase 4 / Oct 2027 onward</span><h4>Full launch and live ops</h4><p>Full India launch in October 2027, then Season 1 with new modes and maps, community events, publisher partnerships and Asia-Pacific expansion.</p><span class="gate">Next: paid ads and monetisation, then pre-seed if needed</span></li>
             </ol>
-            <p class="mono vc-where-label">Where to play: hypotheses to test in soft launch</p>
+            <p class="mono vc-where-label">Where we play: battle royale, outdoors, on every phone</p>
             <div class="vc-where">
-              <div><b>Shorter sessions</b><span>Hypothesis: quicker matches suit players who drop out of 20-minute rounds.</span></div>
-              <div><b>Everyday phones</b><span>Hypothesis: smooth play on mid-range Android widens the reachable market.</span></div>
-              <div><b>Fair monetisation</b><span>Hypothesis: cosmetics-only spending builds trust and lifts long-term retention.</span></div>
+              <div><b>Screen battle royales</b><span>BGMI, Free Fire MAX and Call of Duty: Mobile run on every phone, but players stay indoors tapping screens.</span></div>
+              <div><b>AR outdoor shooters</b><span>LightClash AR and Light Wars AR take play outdoors but are iPhone only, while 93% of phones in India run Android.</span></div>
+              <div class="us"><b>LastGround BR</b><span>The only one that combines battle royale, outdoor play and every phone, with geofenced safe play zones in every match.</span></div>
             </div>
           </article>
         </div>
 
-        <p class="vc-foot">LastGround BR is pre-launch, so nothing here is traction. Market figures: Newzoo, global games market 2025 and genre playtime share; Sensor Tower, mobile in-app spend 2025. Battle royale revenue estimates vary by research firm. Unit-economics and growth figures are my model assumptions, set as targets to test in soft launch.</p>
+        <p class="vc-foot">Pre-launch. Sources: Sensor Tower, State of Mobile Gaming 2025 ($4.3B, ~$2.1B, ~$200M); Statista and Google/VGM 2023 (273M); EY-FICCI 2025, PIB 2026 and Google/VGM 2023 (92.4M); Niko Partners 2024 (57%); Mordor Intelligence 2026 (~15% growth, 5G latency); Google I/O 2023 via AR Insider (1.4B Android phones); StatCounter, June 2026 (93% Android). Core players draw on MoSPI 2025, Niko Partners 2024 and Ultra/Newzoo 2022. The 650K players and ~$75K year-1 figures are our team's estimates, and revenue and marketing per player are derived from them. Waitlist and view counts come from our own dashboards, 13-15 Dec 2026.</p>
       </div>
     </section>
 
@@ -1165,15 +1188,15 @@ dialog.story::backdrop { background: rgba(6, 7, 13, 0.72); -webkit-backdrop-filt
                 <div class="stop-head">
                   <div class="badge"><span class="mono-mark" aria-hidden="true">LG</span></div>
                   <div>
-                    <h3 class="tl-title">Founder <span>of LastGround BR</span></h3>
+                    <h3 class="tl-title">Co-founder and Tech Lead <span>of LastGround BR</span></h3>
                     <div class="tl-meta mono"><span>2026</span><span>Pre-launch</span></div>
                   </div>
                 </div>
-                <p class="tl-ctx">Mobile free-to-play battle royale. <a href="https://lastgroundbr.com/" target="_blank" rel="noopener">lastgroundbr.com</a></p>
+                <p class="tl-ctx">Outdoor AR battle royale, India first. <a href="https://lastgroundbr.com/" target="_blank" rel="noopener">lastgroundbr.com</a></p>
                 <ul class="bullets">
-                  <li style="--i:0">Sized the market top-down and checked it bottom-up: a ~$5B mobile battle royale segment, with a year-three target of about $4.4M.</li>
-                  <li style="--i:1">Modelled per-install unit economics (net LTV $0.95 against a $0.72 blended CAC) and the retention levels that keep paid growth worthwhile.</li>
-                  <li style="--i:2">Set a phased growth strategy: prove retention, then monetisation, then scale paid acquisition only while payback stays under 180 days. <a href="#venture">See the case</a>.</li>
+                  <li style="--i:0">Co-founded the venture with two fellow ESCP MBAs and built the playable Unity MVP in 1.5 months: AR camera aiming, multiplayer lobbies joined by code or QR, and 299 automated tests.</li>
+                  <li style="--i:1">Sized the market at 273M shooter players in Asia-Pacific (~$2.1B a year) and 92.4M in India (~$200M), with a year-1 target of 650K players.</li>
+                  <li style="--i:2">Tested demand before launch: 1,244 waitlist sign-ups in 25 hours and 7K organic views in two weeks, with zero ad spend. Planned a soft launch in India in June 2027 and a full launch in October 2027. <a href="#venture">See the case</a>.</li>
                 </ul>
                 <div class="stop-head" style="margin-top:34px">
                   <div class="badge"><svg aria-hidden="true" style="fill:#3DCD58"><use href="#si-schneiderelectric"/></svg></div>
