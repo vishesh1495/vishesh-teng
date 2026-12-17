@@ -192,13 +192,13 @@ button { font: inherit; color: inherit; }
 .fact .k { color: var(--ink-2); font-size: 0.9375rem; line-height: 1.4; max-width: 24ch; }
 
 /* ---------- Sweep ---------- */
-.sweep { position: relative; height: 90svh; min-height: 520px; overflow: hidden; background: var(--paper); }
-.sweep-blob { position: absolute; left: 50%; top: 100%; width: 60vmax; height: 60vmax; margin-left: -30vmax; margin-top: -30vmax; border-radius: 50%; background: var(--cobalt); transform: scale(0.05); }
+.sweep { position: relative; height: 26svh; min-height: 190px; overflow: hidden; background: var(--paper); }
+.sweep-blob { position: absolute; left: 50%; top: 100%; width: 60vmax; height: 60vmax; margin-left: -30vmax; margin-top: -30vmax; border-radius: 50%; background: var(--cobalt); transform: scale(0.4); }
 .sweep.on .sweep-blob { transform: scale(3.4); transition: transform 1600ms var(--ease-io); }
 @supports (animation-timeline: view()) {
   @media (prefers-reduced-motion: no-preference) {
-    .sweep .sweep-blob, .sweep.on .sweep-blob { transition: none; animation: blob-grow linear both; animation-timeline: view(); animation-range: entry 20% exit 35%; }
-    @keyframes blob-grow { from { transform: scale(0.05); } to { transform: scale(3.4); } }
+    .sweep .sweep-blob, .sweep.on .sweep-blob { transition: none; animation: blob-grow linear both; animation-timeline: view(); animation-range: entry 0% exit 20%; }
+    @keyframes blob-grow { from { transform: scale(0.4); } to { transform: scale(3.4); } }
   }
 }
 @media (prefers-reduced-motion: reduce) { .sweep-blob { transform: scale(3.4); } }
@@ -1550,7 +1550,7 @@ dialog.story::backdrop { background: rgba(6, 7, 13, 0.72); -webkit-backdrop-filt
   once('.impact .bars', 'in', { threshold: 0.3 });
   once('.ue', 'in', { threshold: 0.3 });
   once('#signoff', 'in', { threshold: 0.5 });
-  once('#sweep', 'on', { threshold: 0.35 });
+  once('#sweep', 'on', { threshold: 0.15 });
   once('.cols', 'in', { threshold: 0.2 });
   once('.tools', 'in', { threshold: 0.2 });
   once('#edu-list', 'in', { threshold: 0.2 });
