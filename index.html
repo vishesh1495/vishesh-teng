@@ -576,44 +576,16 @@ dialog.story::backdrop { background: rgba(6, 7, 13, 0.72); -webkit-backdrop-filt
 .vc-points li { position: relative; padding-left: 20px; line-height: 1.55; font-size: 0.9375rem; color: var(--frost); }
 .vc-points li::before { content: ""; position: absolute; left: 0; top: 0.75em; width: 9px; height: 1px; background: var(--glow); }
 .vc-points b { font-weight: 600; }
-/* Market funnel: stepped bars, labelled; widths are not to scale */
-.funnel { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
-.funnel li { width: var(--w); margin-inline: auto; border-radius: 8px; padding: 14px 18px; display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 2px 14px; align-items: baseline; background: rgba(130, 144, 255, var(--a)); border: 1px solid rgba(130, 144, 255, 0.35); }
-.funnel .lvl { font-family: var(--mono); font-size: 0.6875rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--glow); }
-.funnel .val { grid-row: span 2; font-stretch: 125%; font-weight: 700; font-size: clamp(1.25rem, 2vw, 1.7rem); letter-spacing: -0.03em; white-space: nowrap; text-align: right; }
-.funnel .lab { font-size: 0.875rem; line-height: 1.35; color: var(--frost); }
-.funnel li.som { background: var(--cobalt); border-color: var(--cobalt); }
-.funnel li.som .lvl { color: #ffffff; }
-/* Unit economics: per-install waterfall */
 .kpis { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0 18px; }
 .kpis div { display: grid; gap: 4px; padding-top: 12px; border-top: 1px solid var(--nline); }
-.kpis b { font-stretch: 125%; font-weight: 700; font-size: clamp(1.3rem, 2vw, 1.8rem); letter-spacing: -0.03em; line-height: 1.05; white-space: nowrap; }
-.kpis span { font-size: 0.8125rem; line-height: 1.35; color: var(--frost-2); }
-.wf { list-style: none; margin: 0; padding: 0; display: grid; gap: 9px; }
-.wf li { display: grid; grid-template-columns: minmax(0, 11rem) minmax(0, 1fr) 5.2rem; gap: 14px; align-items: center; font-size: 0.875rem; }
-.wf .wl { line-height: 1.3; }
-.wf .wl small { display: block; color: var(--frost-2); font-size: 0.75rem; }
-.wf .track { position: relative; height: 12px; border-radius: 3px; background: rgba(233, 234, 242, 0.06); }
-.wf .seg { position: absolute; top: 0; bottom: 0; left: var(--l); width: var(--w); border-radius: 3px; background: var(--glow); transform-origin: left; }
-.wf .neg .seg { background: #ff7a7a; }
-.wf .tot .seg { background: var(--frost); }
-.wf .cac .seg { background: transparent; border: 1.5px dashed var(--frost); }
-.wf .wv { font-family: var(--mono); font-size: 0.8125rem; text-align: right; white-space: nowrap; }
-.wf .neg .wv { color: #ff9c9c; }
-.wf .tot .wl, .wf .tot .wv { font-weight: 600; color: var(--frost); }
-@media (prefers-reduced-motion: no-preference) {
-  .js .wf .seg { transform: scaleX(0); }
-  .js .wf.in .seg { transform: none; transition: transform 1000ms var(--ease); transition-delay: calc(var(--i) * 90ms); }
-}
-.gates { display: flex; flex-wrap: wrap; gap: 8px; }
-.gates span { font-family: var(--mono); font-size: 0.75rem; letter-spacing: 0.04em; padding: 6px 12px; border-radius: 999px; border: 1px solid rgba(130, 144, 255, 0.5); color: var(--frost); }
-/* Growth strategy: phased plan with gates */
-.phases { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; counter-reset: ph; }
-.phase { display: grid; gap: 10px; align-content: start; padding: 20px 0 0; border-top: 2px solid var(--glow); }
-.phase .mono { color: var(--frost-2); }
-.phase h4 { margin: 0; font-stretch: 112%; font-weight: 700; font-size: 1.125rem; line-height: 1.25; }
-.phase p { font-size: 0.9375rem; line-height: 1.5; color: var(--frost); }
-.phase .gate { font-family: var(--mono); font-size: 0.75rem; letter-spacing: 0.04em; line-height: 1.5; color: var(--glow); }
+.kpis b { font-stretch: 125%; font-weight: 700; font-size: clamp(1.5rem, 2.4vw, 2.2rem); letter-spacing: -0.03em; line-height: 1.05; white-space: nowrap; }
+.kpis span { font-size: 0.875rem; line-height: 1.4; color: var(--frost-2); }
+.vc-grid.three { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.vc-big { font-stretch: 125%; font-weight: 700; font-size: clamp(2.2rem, 3.6vw, 3.2rem); line-height: 0.95; letter-spacing: -0.04em; color: var(--glow); }
+.vc-big small { display: block; margin-top: 10px; font-stretch: 100%; font-weight: 400; font-size: 0.875rem; line-height: 1.4; letter-spacing: 0; color: var(--frost-2); }
+.vc-panel > p:not(.vc-note):not(.mono) { font-size: 0.9375rem; line-height: 1.55; color: var(--frost); }
+.vc-panel .takeaway { padding-top: 14px; border-top: 1px solid var(--nline); }
+.vc-panel .takeaway b { color: var(--glow); font-weight: 600; }
 .vc-where-label { color: var(--glow); margin-bottom: -8px; }
 .vc-where { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
 .vc-where div { display: grid; gap: 6px; padding: 16px 18px; border-radius: var(--r); background: rgba(233, 234, 242, 0.04); border: 1px solid var(--nline); }
@@ -628,20 +600,13 @@ dialog.story::backdrop { background: rgba(6, 7, 13, 0.72); -webkit-backdrop-filt
 .vc-where div.us span { color: rgba(255, 255, 255, 0.86); }
 .vc-foot { margin-top: 22px; color: var(--frost-2); font-size: 0.8125rem; line-height: 1.55; max-width: 110ch; }
 .vc-foot a { color: var(--frost); }
-@media (max-width: 1180px) {
-  .phases { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-}
 @media (max-width: 900px) {
-  .vc-head, .vc-grid { grid-template-columns: minmax(0, 1fr); }
+  .vc-head, .vc-grid, .vc-grid.three { grid-template-columns: minmax(0, 1fr); }
   .vc-where { grid-template-columns: minmax(0, 1fr); }
 }
 @media (max-width: 680px) {
-  .phases { grid-template-columns: minmax(0, 1fr); }
   .kpis { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .kpis div:nth-child(n + 3) { margin-top: 14px; }
-  .funnel li { width: 100% !important; }
-  .wf li { grid-template-columns: minmax(0, 1fr) 5rem; gap: 6px 10px; }
-  .wf .track { grid-column: 1 / -1; grid-row: 2; }
 }
 
 /* ---------- Responsive ---------- */
@@ -865,7 +830,7 @@ dialog.story::backdrop { background: rgba(6, 7, 13, 0.72); -webkit-backdrop-filt
               <p class="mono">04 / Found</p>
               <h3 class="step-line">And I'm building my own.</h3>
               <p class="step-year">2026</p>
-              <p class="step-copy">Co-founder and Tech Lead of LastGround BR, an outdoor AR battle royale played in real parks with real friends. I built the Unity MVP in 1.5 months, sized the market and planned the launch in India.<span>1,244 players joined the waitlist in 25 hours, with zero ad spend.</span></p>
+              <p class="step-copy">Co-founder and Tech Lead of LastGround BR, an outdoor AR battle royale played in real parks with real friends. I built the Unity MVP in 1.5 months, sized the market and planned the launch in India.<span>1,200+ players joined the waitlist in 25 hours, with zero ad spend.</span></p>
             </div>
           </div>
         </article>
@@ -1032,7 +997,7 @@ dialog.story::backdrop { background: rgba(6, 7, 13, 0.72); -webkit-backdrop-filt
             <h2 class="title" id="venture-title">LastGround BR</h2>
           </div>
           <div class="vc-intro">
-            <p><b>Real World Royale: an outdoor AR battle royale you play in real parks and campuses, with real friends, using only your phone.</b> I co-founded it with two fellow ESCP MBAs, built the playable Unity MVP in 1.5 months, and ran the business side like a client engagement: size the market, test demand, model the economics, then plan the launch.</p>
+            <p><b>Real World Royale: an outdoor AR battle royale you play in real parks and campuses, with real friends, using only your phone.</b> I co-founded it with two fellow ESCP MBAs, built the playable Unity MVP and ran the business side like a client engagement: size the market, test demand, model the economics, then plan the launch.</p>
             <div class="vc-ctas">
               <a class="btn btn-frost" href="https://lastgroundbr.com/" target="_blank" rel="noopener">Visit lastgroundbr.com <svg class="ico" aria-hidden="true"><use href="#ic-arrow-up-right"/></svg></a>
               <a class="btn btn-line" href="https://youtu.be/D8MdcFVIVUM" target="_blank" rel="noopener">Watch gameplay <svg class="ico" aria-hidden="true"><use href="#ic-arrow-up-right"/></svg></a>
@@ -1042,75 +1007,40 @@ dialog.story::backdrop { background: rgba(6, 7, 13, 0.72); -webkit-backdrop-filt
 
         <div class="vc-grid">
           <article class="vc-panel vc-traction" aria-labelledby="vc-demand">
-            <div class="vc-panel-head"><h3 id="vc-demand">Demand signals</h3><span class="mono">Before launch, zero ad spend</span></div>
+            <div class="vc-panel-head"><h3 id="vc-demand">Impact so far</h3><span class="mono">Before launch, zero ad spend</span></div>
             <div class="kpis">
-              <div><b>1,244</b><span>waitlist sign-ups in the first 25 hours</span></div>
-              <div><b>7K</b><span>organic views in 2 weeks (YouTube Shorts and Instagram)</span></div>
-              <div><b>~30</b><span>playtest matches, ~6 minutes on average, on 8 Android phones</span></div>
-              <div><b>1.5 mo</b><span>to a playable Unity MVP, with 299 automated tests</span></div>
-            </div>
-          </article>
-
-          <article class="vc-panel" aria-labelledby="vc-market">
-            <div class="vc-panel-head"><h3 id="vc-market">Market sizing</h3><span class="mono">Asia-Pacific, India first</span></div>
-            <ol class="funnel" aria-label="Market sizing funnel">
-              <li style="--w:100%;--a:0.08"><span class="lvl">Context</span><span class="val">$4.3B</span><span class="lab">Spent on mobile shooters every year</span></li>
-              <li style="--w:91%;--a:0.14"><span class="lvl">TAM &middot; Asia-Pacific</span><span class="val">~$2.1B</span><span class="lab">273M shooter players</span></li>
-              <li style="--w:82%;--a:0.20"><span class="lvl">SAM &middot; India</span><span class="val">~$200M</span><span class="lab">92.4M shooter players</span></li>
-              <li style="--w:72%;--a:0.27"><span class="lvl">Core players</span><span class="val">22.9M</span><span class="lab">India's core shooter players</span></li>
-              <li class="som" style="--w:62%"><span class="lvl">SOM &middot; Year 1</span><span class="val">~$75K</span><span class="lab">650K players</span></li>
-            </ol>
-            <ul class="vc-points">
-              <li><b>Why India first:</b> 57% of Indian mobile gamers recently played a battle royale, battle royale and FPS games are growing about 15% a year to 2031, and shooters are the top-earning genre.</li>
-              <li><b>Why now:</b> AR runs on 1.4B+ Android phones, India's 5G keeps lag under 30 ms, and the 2025 Online Gaming Act bans money games while backing social games.</li>
-              <li><b>Then:</b> expand from India across Asia-Pacific's 273M shooter players.</li>
-            </ul>
-            <p class="vc-note">Bars show the order of the funnel and are not to scale.</p>
-          </article>
-
-          <article class="vc-panel" aria-labelledby="vc-unit">
-            <div class="vc-panel-head"><h3 id="vc-unit">Unit economics</h3><span class="mono">Free to play, two income sources</span></div>
-            <div class="kpis">
-              <div><b>~$0.12</b><span>revenue per player in year 1 ($75K / 650K)</span></div>
-              <div><b>$0</b><span>ad spend behind the first 1,244 sign-ups</span></div>
-              <div><b>~$0.03</b><span>marketing budget per year-1 player</span></div>
-              <div><b>$900</b><span>multiplayer, database and cloud costs to launch</span></div>
-            </div>
-            <ul class="vc-points">
-              <li><b>Advertisers pay:</b> a player out of free matches watches one rewarded ad for one more match, or waits for the refill timer, which brings them back daily.</li>
-              <li><b>Players pay:</b> match tickets to play on right away, skins and items in the store, and a seasonal battle pass.</li>
-            </ul>
-            <ul class="wf" aria-label="$50K launch budget by use">
-              <li style="--i:0"><span class="wl">Game development<small>Unity/AR developer, 3D art, QA</small></span><span class="track"><span class="seg" style="--l:0%;--w:47.6%"></span></span><span class="wv">$23,800</span></li>
-              <li style="--i:1"><span class="wl">Marketing<small>Launch and player growth</small></span><span class="track"><span class="seg" style="--l:47.6%;--w:33.9%"></span></span><span class="wv">$16,943</span></li>
-              <li style="--i:2"><span class="wl">Tech, tools and devices</span><span class="track"><span class="seg" style="--l:81.5%;--w:9.5%"></span></span><span class="wv">$4,757</span></li>
-              <li style="--i:3"><span class="wl">Legal, contingency and taxes</span><span class="track"><span class="seg" style="--l:91%;--w:9%"></span></span><span class="wv">$4,500</span></li>
-              <li class="tot" style="--i:4"><span class="wl">Launch budget</span><span class="track"><span class="seg" style="--l:0%;--w:100%"></span></span><span class="wv">$50,000</span></li>
-            </ul>
-            <ul class="vc-points">
-              <li><b>So what:</b> at about $0.12 per player, paid acquisition cannot carry growth. Growth has to be organic first, and paid ads scale only once beta day-1 and day-7 return rates show that players come back.</li>
-            </ul>
-            <div class="gates" aria-label="Technical targets by launch"><span>30+ fps on a &#8377;10,000 phone</span><span>&lt;75 ms shot to hit</span><span>99% crash-free</span><span>&lt;15% battery per match</span></div>
-          </article>
-
-          <article class="vc-panel wide" aria-labelledby="vc-growth">
-            <div class="vc-panel-head"><h3 id="vc-growth">Growth strategy</h3><span class="mono">Roadmap, Nov 2026 - Mar 2028</span></div>
-            <ol class="phases">
-              <li class="phase"><span class="mono">Phase 1 / Nov 2026 - Mar 2027</span><h4>Build and create buzz</h4><p>Finish the MVP by February 2027. Grow the waitlist through YouTube Shorts and Instagram, then run a closed beta with the waitlist players.</p><span class="gate">Gate: a playable beta, MVP by Feb 2027</span></li>
-              <li class="phase"><span class="mono">Phase 2 / Apr - Jun 2027</span><h4>Soft launch in India</h4><p>Go live on Google Play, run a creators and colleges programme, then test targeted ads. Soft launch in India in June 2027.</p><span class="gate">Gate: day-1 and day-7 return rates</span></li>
-              <li class="phase"><span class="mono">Phase 3 / Jul - Sep 2027</span><h4>Expand</h4><p>Ship player updates from live feedback, widen across India and start launch ads once the technical targets hold.</p><span class="gate">Gate: 30+ fps, &lt;75 ms, 99% crash-free</span></li>
-              <li class="phase"><span class="mono">Phase 4 / Oct 2027 onward</span><h4>Full launch and live ops</h4><p>Full India launch in October 2027, then Season 1 with new modes and maps, community events, publisher partnerships and Asia-Pacific expansion.</p><span class="gate">Next: paid ads and monetisation, then pre-seed if needed</span></li>
-            </ol>
-            <p class="mono vc-where-label">Where we play: battle royale, outdoors, on every phone</p>
-            <div class="vc-where">
-              <div><b>Screen battle royales</b><span>BGMI, Free Fire MAX and Call of Duty: Mobile run on every phone, but players stay indoors tapping screens.</span></div>
-              <div><b>AR outdoor shooters</b><span>LightClash AR and Light Wars AR take play outdoors but are iPhone only, while 93% of phones in India run Android.</span></div>
-              <div class="us"><b>LastGround BR</b><span>The only one that combines battle royale, outdoor play and every phone, with geofenced safe play zones in every match.</span></div>
+              <div><b>1,200+</b><span>players joined the waitlist in the first 25 hours</span></div>
+              <div><b>7K</b><span>organic views in two weeks on YouTube Shorts and Instagram</span></div>
+              <div><b>1.5 mo</b><span>to a playable Unity MVP: AR aiming and multiplayer lobbies</span></div>
+              <div><b>92M</b><span>shooter players in India, the launch market</span></div>
             </div>
           </article>
         </div>
 
-        <p class="vc-foot">Pre-launch. Sources: Sensor Tower, State of Mobile Gaming 2025 ($4.3B, ~$2.1B, ~$200M); Statista and Google/VGM 2023 (273M); EY-FICCI 2025, PIB 2026 and Google/VGM 2023 (92.4M); Niko Partners 2024 (57%); Mordor Intelligence 2026 (~15% growth, 5G latency); Google I/O 2023 via AR Insider (1.4B Android phones); StatCounter, June 2026 (93% Android). Core players draw on MoSPI 2025, Niko Partners 2024 and Ultra/Newzoo 2022. The 650K players and ~$75K year-1 figures are our team's estimates, and revenue and marketing per player are derived from them. Waitlist and view counts come from our own dashboards, 13-15 Dec 2026.</p>
+        <div class="vc-grid three" style="margin-top:14px">
+          <article class="vc-panel" aria-labelledby="vc-market">
+            <div class="vc-panel-head"><h3 id="vc-market">Market sizing</h3></div>
+            <div class="vc-big">273M<small>shooter players in Asia-Pacific, a ~$2.1B-a-year market</small></div>
+            <p>Sized the market from Asia-Pacific down to India and its core battle royale players, then chose India as the launch market.</p>
+            <p class="takeaway"><b>Why India first:</b> battle royale is already mainstream there, 93% of phones run Android, 5G keeps lag low, and a 2025 law backs social games over money games.</p>
+          </article>
+
+          <article class="vc-panel" aria-labelledby="vc-unit">
+            <div class="vc-panel-head"><h3 id="vc-unit">Unit economics</h3></div>
+            <div class="vc-big">2<small>income sources in a free game: advertisers and players</small></div>
+            <p>Modelled revenue per player from rewarded ads, match tickets, skins and a seasonal battle pass, and set it against the cost to build, run and launch the game.</p>
+            <p class="takeaway"><b>The conclusion:</b> growth has to be organic first. Paid ads scale only once beta players show they come back on day 1 and day 7.</p>
+          </article>
+
+          <article class="vc-panel" aria-labelledby="vc-growth">
+            <div class="vc-panel-head"><h3 id="vc-growth">Growth strategy</h3></div>
+            <div class="vc-big">2027<small>planned launch: India first, then Asia-Pacific</small></div>
+            <p>Build a waitlist through short-form video, recruit creators and college communities, soft launch on Google Play in India, then run a full launch with seasons and community events.</p>
+            <p class="takeaway"><b>Where we play:</b> the only game that combines battle royale, outdoor play and every phone, with geofenced safe zones in every match.</p>
+          </article>
+        </div>
+
+        <p class="vc-foot">Market figures come from public sources: Sensor Tower, State of Mobile Gaming 2025; Statista and Google/VGM 2023; EY-FICCI 2025; StatCounter, June 2026. Traction comes from our own dashboards, December 2026. Forecasts, the unit-economics model and the launch budget are confidential, and I'm happy to walk through them in conversation.</p>
       </div>
     </section>
 
@@ -1194,9 +1124,9 @@ dialog.story::backdrop { background: rgba(6, 7, 13, 0.72); -webkit-backdrop-filt
                 </div>
                 <p class="tl-ctx">Outdoor AR battle royale, India first. <a href="https://lastgroundbr.com/" target="_blank" rel="noopener">lastgroundbr.com</a></p>
                 <ul class="bullets">
-                  <li style="--i:0">Co-founded the venture with two fellow ESCP MBAs and built the playable Unity MVP in 1.5 months: AR camera aiming, multiplayer lobbies joined by code or QR, and 299 automated tests.</li>
-                  <li style="--i:1">Sized the market at 273M shooter players in Asia-Pacific (~$2.1B a year) and 92.4M in India (~$200M), with a year-1 target of 650K players.</li>
-                  <li style="--i:2">Tested demand before launch: 1,244 waitlist sign-ups in 25 hours and 7K organic views in two weeks, with zero ad spend. Planned a soft launch in India in June 2027 and a full launch in October 2027. <a href="#venture">See the case</a>.</li>
+                  <li style="--i:0">Co-founded the venture with two fellow ESCP MBAs and built the playable Unity MVP in 1.5 months, with AR camera aiming and multiplayer lobbies.</li>
+                  <li style="--i:1">Sized the market at 273M shooter players in Asia-Pacific, chose India's 92M as the launch market, and modelled the unit economics behind an organic-first growth plan.</li>
+                  <li style="--i:2">Tested demand before launch: 1,200+ waitlist sign-ups in 25 hours and 7K organic views in two weeks, with zero ad spend. <a href="#venture">See the case</a>.</li>
                 </ul>
                 <div class="stop-head" style="margin-top:34px">
                   <div class="badge"><svg aria-hidden="true" style="fill:#3DCD58"><use href="#si-schneiderelectric"/></svg></div>
@@ -1560,7 +1490,6 @@ dialog.story::backdrop { background: rgba(6, 7, 13, 0.72); -webkit-backdrop-filt
   }
   once('.assemble', 'in', { threshold: 0.2 });
   once('.impact .bars', 'in', { threshold: 0.3 });
-  once('.wf', 'in', { threshold: 0.3 });
   once('#signoff', 'in', { threshold: 0.5 });
   once('#sweep', 'on', { threshold: 0.35 });
   once('.cols', 'in', { threshold: 0.2 });
